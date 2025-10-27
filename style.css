@@ -14,3 +14,16 @@ body {
 }
 
 /* add styles here */
+header {
+   background-color: #1E3A8A;
+   color: white;
+   padding: 20px 0;
+   text-align: center;
+   box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+}
+
+h1, h2, h3 {
+   font-weight: 600;
+   color: #1E3A8A;
+   margin-bottom: 10px;
+}
